@@ -1,8 +1,10 @@
 🧑‍💼 Job Portal Platform
+
 A complete Job Portal Web Application where users can register, apply for jobs, and companies can post job openings.
 This project is built to demonstrate Java, Spring Boot, MySQL, and modern web development practices.
 
 🚀 Features
+
 👤 User Management: Registration, Login & Profile Management
 💼 Job Listings: View, Search, and Apply for jobs
 🏢 Company Module: Employers can post and manage job openings
@@ -10,6 +12,7 @@ This project is built to demonstrate Java, Spring Boot, MySQL, and modern web de
 🗄 Database Integration with MySQL
 🎨 Modern Frontend Design for user-friendly experience
 🛠️ Tech Stack
+
 Backend: Java, Spring Boot, Spring Security, JPA/Hibernate
 Frontend: HTML, CSS, JavaScript
 Database: MySQL
